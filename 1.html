@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lalitha Portfolio</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    }
+
+    header {
+      text-align: center;
+      padding: 30px;
+      color: white;
+    }
+
+    .card {
+      background: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+    }
+    .card1 {
+        width: max-content;
+      background: white;
+      margin: 07px;
+      padding: 07px;
+      border-radius: 07px;
+      box-shadow: 0 0 10px gray;
+    }
+
+    .skill {
+      margin: 10px 0;
+    }
+
+    .bar {
+      height: 10px;
+      background: lightgray;
+      border-radius: 5px;
+    }
+
+    .html { width: 90%; background: rgb(213, 194, 158); }
+    .css { width: 80%; background: rgb(160, 160, 225); }
+    .js { width: 70%; background: light pink; }
+    .react js{ width:70%; background-color: #ACB6E5;}
+    h2 {
+  transition: 0.3s;
+}
+
+h2:hover {
+  transform: scale(1.05);
+}
+   .class hidden {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 1s;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.profile:hover {
+transform: translateY(-5px) scale(1.05)
+}
+.profile {
+  width: 100px;
+  height: auto;
+  border-radius: 10px;
+  float: left;
+  margin-right: 15px;
+ }
+.about-container p {
+  line-height: 1.6;
+}  button {
+      padding: 8px 15px;
+      border: none;
+      background: teal;
+      color: white;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: darkcyan;
+      transform: translateY(-5px) scale(1.05)
+
+    }
+
+    .icon {
+
+      padding: 5px;
+      border-radius: 50%;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: black;
+      color: white;
+    }
+
+    .footer-icon {
+      color: gold;
+      font-size: 18px;
+    }
+    .dark {
+  background: #111;
+  color: white;
+}
+
+.dark .card {
+  background: #222;
+  color: white;
+}
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <h1>Hi, I'm Lalitha ✨</h1>
+    <marquee><p>Turning ideas into simple web designs 💻</p></marquee>
+  </header>
+<section class="card1">
+
+<button onclick="toggleDark()">🌙 Dark Mode</button>
+
+</section >
+
+  <section class="card hidden">
+    <h2>About Me</h2>
+    <img src="WhatsApp Image 2026-05-06 at 16.02.25.jpeg" class="profile">
+    <p>I am an MCA student passionate about web development. I am living in Meghalaya. I am passionate about
+                becoming a professional in web development. <br>I have knowledge
+                of <b>HTML, CSS, React JS, and JavaScript</b>, and I am continuously improving
+                my skills to build my own creative projects.<br> I believe in
+                learning step by step and growing into a successful developer.
+        </p>
+  </section>
+
+  <section class="card">
+    <h2>Skills</h2>
+
+    <div class="skill">
+      <p>HTML</p>
+      <div class="bar html"></div>
+    </div>
+
+    <div class="skill">
+      <p>CSS</p>
+      <div class="bar css"></div>
+    </div>
+
+    <div class="skill">
+      <p>JavaScript</p>
+      <div class="bar js"></div>
+    </div>
+    <div class="skill">
+      <p>REACT Js</p>
+      <div class="bar html"></div>
+    </div>
+  </section>
+  
+  <section class="card">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <p>My Portfolio Website</p>
+      <button>View Project</button>
+    </div>
+
+  </section>
+
+  <section class="card">
+    <h2>Contact</h2>
+    <p>
+      <span class="icon">📧</span> ramojilalitha372@gmail.com
+    </p>
+   <p> <span class="icon">📞</span>9392130957</p>
+  </section>
+
+  <footer>
+    © 2026 Lalitha Sagarika | My Web Project 
+    <span class="footer-icon">✨</span>
+  </footer>
+<script>
+function toggleDark() {
+  document.body.classList.toggle("dark");
+}
+</script>
+</body>
+</html>
